@@ -1,4 +1,4 @@
-React.js UI Design Project
+React.js UI Design 
 
 A **React.js UI Design Project** featuring a modern, minimal, and fully responsive layout.  
 Built with reusable components and clean architecture, this UI demo highlights my approach to front-end design, focusing on:
